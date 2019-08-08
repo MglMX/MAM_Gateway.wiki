@@ -64,7 +64,7 @@ To indicate properties of the message that should be encrypted by the system, a 
 }
 ```
 
-This will result in the message inserted in the tangle with the filed firstName encrypted. Example:
+This will result in the message inserted in the channel with the field _firstName_ encrypted. Example:
 ```javascript
 data:{
   firstName : "4edbfc1d0e8b42c3c4392da06dfb442dd6d66542a207487464532c7cc6f2ae50",

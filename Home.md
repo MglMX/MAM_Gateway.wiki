@@ -1,5 +1,5 @@
 # MAM Gateway
-System that helps to create and manage MAM Channels using an API. Users can create an account in the system to create channels and partially encrypt the information that is inside a message of the channel. JSON schemas can be use to standardize the messages that are inserted in a channel.
+System that helps to create and manage MAM Channels using an API. Users can create an account in the system to create channels and partially encrypt the information that is inside a message of the channel. JSON schemas can be used to standardize the messages that are inserted in a channel.
 
 ## Channels
 MAM Channels are streams of data that live on the Tangle (IOTA's Distributed ledger). In order to create a channel a seed is needed. When creating a channel, the system will generate a seed and attach a first message to the channel indicating the owner of the channel, a description of the channel, URL of the schema that the channel follows if there is any, users of the system that has permission to access the encrypted information of the messages of the channel and timestamp of creation.

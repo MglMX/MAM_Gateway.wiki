@@ -2,7 +2,7 @@
 System that helps to create and manage MAM Channels using an API. Users can create an account in the system to create channels and partially encrypt the information that is inside a message of the channel. JSON schemas can be used to standardize the messages that are inserted in a channel.
 
 ## Channels
-MAM Channels are streams of data that live on the Tangle (IOTA's Distributed ledger). In order to create a channel a seed is needed. When creating a channel, the system will generate a seed and attach a first message to the channel indicating the owner of the channel, a description of the channel, URL of the schema that the channel follows if there is any, users of the system that has permission to access the encrypted information of the messages of the channel and timestamp of creation.
+MAM Channels are streams of data that live on the Tangle (IOTA's Distributed ledger). In order to create a channel, a seed is needed. When creating a channel, the system will generate a seed and attach a first message to the channel indicating the owner of the channel, a description of the channel, URL of the schema that the channel follows if there is any, users of the system that has permission to access the encrypted information of the messages of the channel and timestamp of creation.
 
 After the channel is created, the system will return a seed necessary to attach new messages to the channel.
 
@@ -71,6 +71,16 @@ data:{
   age: 33
 }
 ```
+
+## Permissions and references
+When creating a channel, it is possible to indicate which users have permissions to read the messages of the channel. The users are indicated with a field _permissions_ in the request containing their IDs. It is also possible to indicate which group of users can get permission to read certain messages of the channel when a reference to a message is made.
+
+When attaching a message to a channel, it is possible to make a reference to a message of another channel. To do it, in the request there must be a property called _reference_ with properties _channel_ with the id of the channel that is going to be referenced and _root_ with the root of the message referenced.
+
+
+
+
+
 
 ## Users
 Users can create an account using the following URI

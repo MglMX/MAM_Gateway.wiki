@@ -77,9 +77,10 @@ When creating a channel, it is possible to indicate which users have permissions
 
 When attaching a message to a channel, it is possible to make a reference to a message of another channel. To do it, in the request there must be a property called _reference_ with properties _channel_ with the id of the channel that is going to be referenced and _root_ with the root of the message referenced.
 
+![Channel example](https://github.com/MglMX/MAM_Gateway/raw/master/docs/img/Channel%20example.jpeg)
 
-
-
+In the image above we can see an example of channel referencing. Alice creates a channel (#A) where she gives permission to Bob to read all the messages and make references to it. Alice indicates that only users of Group C can read referenced messages.
+Bob creates a channel (#B) with permission to read the messages for Charlie. In one of the messages he makes a reference to message #A2 in Alice channel. Since Alice gave permission to users of group C to read referenced messages, and Charlie belongs to group C, now Charlie has permissions to read message #A2.
 
 
 ## Users
@@ -95,6 +96,8 @@ It will return a JSON Web Token that will identify the user in the next API call
 
 `{'Authorization' : 'Bearer <GIVEN_TOKEN>}`
 
+### Groups
+Users can belong to groups. Groups are used to provide permission to read referenced messages.
 
 
 

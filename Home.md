@@ -45,22 +45,6 @@ This is an example of schema:
    "duration": 120,
    "status": "APPROVED"
 }
-```
-
-```javascript
-"message": {
-   "caregiver": {
-     "firstName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422",
-      "lastName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422"
-    },
-   "work_item": "f74f1ffa992a2df0040a4c80bd89146a4befab1ff57122743542c840f24c63ba",
-   "organization": "cbc6fed1dd7a274431b7e37e3f0a9ce3c8e6116111b83eefd51ecc339c26d98f",
-   "start_time": "10 July 2019",
-   "end_time": "11 July 2019",
-   "duration": 120,
-   "status": "APPROVED"
-}
-
 "encryptedFields": [
     {
         "field": "firstName",
@@ -87,6 +71,23 @@ This is an example of schema:
          "algorithm": "sha256"
       }
     ]
+```
+
+```javascript
+"message": {
+   "caregiver": {
+     "firstName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422",
+      "lastName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422"
+    },
+   "work_item": "f74f1ffa992a2df0040a4c80bd89146a4befab1ff57122743542c840f24c63ba",
+   "organization": "cbc6fed1dd7a274431b7e37e3f0a9ce3c8e6116111b83eefd51ecc339c26d98f",
+   "start_time": "10 July 2019",
+   "end_time": "11 July 2019",
+   "duration": 120,
+   "status": "APPROVED"
+}
+
+
 ```
 The following message would be valid:
 ```javascript

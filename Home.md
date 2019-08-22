@@ -32,63 +32,6 @@ This is an example of schema:
 }
 ```
 
-```javascript
-"message": {
-   "caregiver": {
-     "firstName": "Juan",
-      "lastName": "Tenorio"
-    },
-   "work_item": "Location Zuid",
-   "organization": "De Linde",
-   "start_time": "10 July 2019",
-   "end_time": "11 July 2019",
-   "duration": 120,
-   "status": "APPROVED"
-}
-"encryptedFields": [
-    {
-        "field": "firstName",
-        "hash": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422",
-        "salt": "142f46d14b03affe79bfc88553d5e53c",
-        "algorithm": "sha256"
-     },
-     {
-        "field": "lastName",
-        "hash": "ea5612139e74191b8fc236ad1318b36589961a14c4e8e9860bb70e7c1470bc4e",
-        "salt": "1664641f62741d45fe542f9569b3d7a7",
-        "algorithm": "sha256"
-      },
-      {
-         "field": "work_item",
-         "hash": "f74f1ffa992a2df0040a4c80bd89146a4befab1ff57122743542c840f24c63ba",
-         "salt": "016f05dea64bd39f53f2686234a4f916",
-         "algorithm": "sha256"
-      },
-      {
-         "field": "organization",
-         "hash": "cbc6fed1dd7a274431b7e37e3f0a9ce3c8e6116111b83eefd51ecc339c26d98f",
-         "salt": "ff412f8350d3eefc346c500e2fb792b7",
-         "algorithm": "sha256"
-      }
-    ]
-```
-
-```javascript
-"message": {
-   "caregiver": {
-     "firstName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422",
-      "lastName": "99dbe318b30997d3d4152044c4ecf7bd37f9ef017b4b03d4174f54f6fdb8e422"
-    },
-   "work_item": "f74f1ffa992a2df0040a4c80bd89146a4befab1ff57122743542c840f24c63ba",
-   "organization": "cbc6fed1dd7a274431b7e37e3f0a9ce3c8e6116111b83eefd51ecc339c26d98f",
-   "start_time": "10 July 2019",
-   "end_time": "11 July 2019",
-   "duration": 120,
-   "status": "APPROVED"
-}
-
-
-```
 The following message would be valid:
 ```javascript
 data:{

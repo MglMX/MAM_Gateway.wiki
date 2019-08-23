@@ -74,6 +74,22 @@ data:{
   age: 33
 }
 ```
+This is the response when a user with permissions request the message.
+
+```javascript
+data:{
+  firstName : "Alice",
+  age: 33
+},
+encryptedFields: [
+  {
+   field: "firstName",
+   hash: "4edbfc1d0e8b42c3c4392da06dfb442dd6d66542a207487464532c7cc6f2ae50",
+   salt: "0b889f4d6acc6e53b0997e1bd4646898",
+   algorithm: "sha256"
+  }
+]
+```
 
 ## Permissions and references
 When creating a channel, it is possible to indicate which users have permissions to read the messages of the channel. The users are indicated with a field _permissions_ in the request containing their IDs. It is also possible to indicate which group of users can get permission to read certain messages of the channel when a reference to a message is made.
